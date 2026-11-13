@@ -20,6 +20,15 @@
 <p>Please click on the issue below to see its contents.</p>
 
 <div class="previous-issues">
+    <a href="/Magazine/Magazine%20Previous%20Copy.aspx?MagFile=/BookletFiles/Mag%20Oct%202026&MagMonth=October%202026" 
+       class="issue-link">October 2026</a>
+   <span class="separator">|</span>
+    <a href="/Magazine/Magazine%20Previous%20Copy.aspx?MagFile=/BookletFiles/Mag%20Sept%202026&MagMonth=September%202026" 
+       class="issue-link">September 2026</a>
+   <span class="separator">|</span>
+    <a href="/Magazine/Magazine%20Previous%20Copy.aspx?MagFile=/BookletFiles/Mag%20Aug%202026&MagMonth=August%202026" 
+       class="issue-link">August 2026</a>
+   <span class="separator">|</span>
     <a href="/Magazine/Magazine%20Previous%20Copy.aspx?MagFile=/BookletFiles/Mag%20July%202026&MagMonth=July%202026" 
        class="issue-link">July 2026</a>
    <span class="separator">|</span>
@@ -28,15 +37,15 @@
    <span class="separator">|</span>
     <a href="/Magazine/Magazine%20Previous%20Copy.aspx?MagFile=/BookletFiles/Mag%20May%202026&MagMonth=May%202026" 
        class="issue-link">May 2026</a>
-   <span class="separator">|</span>
+<%--   <span class="separator">|</span>
    <a href="/Magazine/Magazine%20Previous%20Copy.aspx?MagFile=/BookletFiles/Mag%20April%2026%20V2&MagMonth=April%202026" 
-       class="issue-link">April 2026</a>
-    <span class="separator">|</span>
+       class="issue-link">April 2026</a>--%>
+ <%--   <span class="separator">|</span>
     <a href="/Magazine/Magazine%20Previous%20Copy.aspx?MagFile=/BookletFiles/Mag%20March%202026&MagMonth=March%202026" 
-       class="issue-link">March 2026</a>
-    <span class="separator">|</span>
-    <a href="/Magazine/Magazine%20Previous%20Copy.aspx?MagFile=/BookletFiles/Mag%20February%202026&MagMonth=February%202026" 
-       class="issue-link">February 2026</a>
+       class="issue-link">March 2026</a>--%>
+   <%-- <span class="separator">|</span>--%>
+    <%--<a href="/Magazine/Magazine%20Previous%20Copy.aspx?MagFile=/BookletFiles/Mag%20February%202026&MagMonth=February%202026" 
+       class="issue-link">February 2026</a>--%>
     <%--<span class="separator">|</span>
     <a href="/Magazine/Magazine%20Previous%20Copy.aspx?MagFile=/BookletFiles/Mag%20January%202026&MagMonth=January%202026" 
        class="issue-link">January 2026</a>--%>

@@ -362,6 +362,12 @@
     <Content Include="BookletFiles\Mag July 2026 booklet.pdf" />
     <Content Include="BookletFiles\Mag Aug 2026.pdf" />
     <Content Include="BookletFiles\Mag Aug 2026 booklet.pdf" />
+    <Content Include="BookletFiles\Mag Sept 2026 booklet.pdf" />
+    <Content Include="BookletFiles\Mag Sept 2026.pdf" />
+    <Content Include="BookletFiles\Mag Oct 2026 booklet.pdf" />
+    <Content Include="BookletFiles\Mag Oct 2026.pdf" />
+    <Content Include="BookletFiles\Mag NOV 2026 booklet.pdf" />
+    <Content Include="BookletFiles\Mag NOV 2026.pdf" />
     <None Include="bundleconfig.json" />
     <Content Include="Surgery\Surgery.aspx" />
     <Content Include="VillageLife\Clubs\Clubs.aspx" />

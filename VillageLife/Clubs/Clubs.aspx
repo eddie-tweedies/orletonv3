@@ -54,10 +54,10 @@
 <hr />
 	<div class="row">
 		<div class="col-md-9 col-sm-9 col-xs-11">
-            <strong>Orleton Parent and Toddler Group</strong><br />
-				<p>Contact: Bethan Jenkins</p>
-				<p><em>Run by parent volunteers from Orleton Pre-School, the Parent and Toddler Group takes place at 
-					Orleton Village Hall every Monday from 10.00am-11.45am. New members always welcome.</em></p>
+            <strong>Orleton Toddlers Group</strong><br />
+				<p>Contact: Bethan Jennings and Charlotte Roberts</p>
+				<p><em>Run by local parent volunteers, the Parent and Toddler Group takes place at 
+					Orleton Village Hall every Monday in term time from 10.00am-11.45am.  New members always welcome.</em></p>
         </div>
 		<div class="col-md-3 col-sm-3 col-xs-11">
             <br /><strong>07534 726222</strong><br />
