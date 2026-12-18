@@ -368,6 +368,8 @@
     <Content Include="BookletFiles\Mag Oct 2026.pdf" />
     <Content Include="BookletFiles\Mag NOV 2026 booklet.pdf" />
     <Content Include="BookletFiles\Mag NOV 2026.pdf" />
+    <Content Include="BookletFiles\Mag DEC 2026.pdf" />
+    <Content Include="BookletFiles\Mag DEC 2026 booklet.pdf" />
     <None Include="bundleconfig.json" />
     <Content Include="Surgery\Surgery.aspx" />
     <Content Include="VillageLife\Clubs\Clubs.aspx" />

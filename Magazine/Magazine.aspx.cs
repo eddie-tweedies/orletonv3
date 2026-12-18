@@ -9,8 +9,8 @@
  
         protected void Page_Load(object sender, EventArgs e)
         {
-            MagFileName = "/BookletFiles/Mag%20NOV%202026";
-            MagDateMonth = "November%202026";
+            MagFileName = "/BookletFiles/Mag%20DEC%202026";
+            MagDateMonth = "December%202026";
         }
 
     }
