@@ -31,7 +31,7 @@ namespace orleton.Leisure
         //private void ShowTopText()
         private void ShowPage()
         {
-            const string query = "SELECT * FROM WalkLongNames WHERE WalkName = ?";
+            const string query = "SELECT * FROM Orl_WalkLongNames WHERE WalkName = ?";
             using (var connection = CreateConnection())
             {
                 using (var command = new OleDbCommand(query, connection))
@@ -51,7 +51,7 @@ namespace orleton.Leisure
             //}
             //private void ShowPhotos()
             //{
-            const string query1 = "SELECT * FROM WalkPhotos WHERE WalkName = ?";
+            const string query1 = "SELECT * FROM Orl_WalkPhotos WHERE WalkName = ?";
             using (var connection = CreateConnection())
             {
                 using (var command = new OleDbCommand(query1, connection))
